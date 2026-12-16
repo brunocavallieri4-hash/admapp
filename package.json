@@ -1,0 +1,39 @@
+{
+  "name": "saas-gestion-minoristas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Punto de venta y gestion para comercios minoristas de Argentina, con precios en piloto automatico",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node --watch servidor/index.ts",
+    "dev:web": "vite web",
+    "build": "vite build web",
+    "start": "node servidor/index.ts",
+    "demo": "node servidor/demo.ts",
+    "test": "node --test \"pruebas/*.test.ts\"",
+    "tipos": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@hono/node-server": "^2.1.13",
+    "fflate": "^0.8.4",
+    "hono": "^5.0.3",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "unpdf": "^3.1.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}

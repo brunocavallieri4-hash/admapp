@@ -1,0 +1,5 @@
+{
+  "name": "Remarca", "short_name": "Remarca", "lang": "es-AR", "start_url": "/caja", "scope": "/", "display": "standalone",
+  "background_color": "#eef1f4", "theme_color": "#16202b",
+  "icons": [{ "src": "/icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
